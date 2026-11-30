@@ -1,5 +1,7 @@
 # Sandustry - «Пульт фабрики», таблица .CT и сохранение (v1.0)
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/sandustry/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)**
+
 «Пульт фабрики» на 17 функций (бесплатные технологии, все 27 построек, всё снаряжение с крюком-кошкой, 3 пресета), таблица Cheat Engine на 5 базовых строк и стартовое сохранение для **Sandustry** (`v0.6.0`, сборка `26751478`, Windows, Steam Deck / Linux и macOS).
 
 ## Скачать
