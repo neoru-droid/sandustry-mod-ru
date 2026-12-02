@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/sandustry/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)
+
+# Sandustry - Mod Menu & Cheat Engine Table (.CT)
+
+Factory Console mod menu (17 options: free tech, 27 buildings, all gear, 3 presets), 5-entry .CT table, and starter save for Windows, Steam Deck, and macOS.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- Factory Console (17 options): gold, Fluxite, artifacts, grid power, free tech, all 27 buildings, 9 upgrade trees, and all gear
+- 3 presets (Comfort, Sandbox, Reset), saved settings, gamepad support (L3 + R3), Steam Deck / Linux, and macOS
+- Sandustry_RU_v1.0.CT table (5 core entries) and starter save (250,000 gold, 15,000 Fluxite, 25 artifacts, tier 3 factory)
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [Sandustry-Trainer-RU-v1.0.zip - 2/72](https://www.virustotal.com/gui/file/f330b4ef646b368573dfdf1ed918e4e45ac1012ea805ea8b7ebcab4d4d9660b0) · [Sandustry-CheatMod-RU-v1.0.zip - 0/72](https://www.virustotal.com/gui/file/a6594c16c5b7b2838185a4943702ca0aae703ebaa86057f386a73242014c7755)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/sandustry/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # Sandustry - «Пульт фабрики», таблица .CT и сохранение (v1.0)
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/sandustry/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)**
