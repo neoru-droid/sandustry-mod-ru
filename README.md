@@ -16,14 +16,14 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows extract and use `Sandustry-Trainer.bat` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [Sandustry-Trainer-RU-v1.0.zip - 2/72](https://www.virustotal.com/gui/file/f330b4ef646b368573dfdf1ed918e4e45ac1012ea805ea8b7ebcab4d4d9660b0) · [Sandustry-CheatMod-RU-v1.0.zip - 0/72](https://www.virustotal.com/gui/file/a6594c16c5b7b2838185a4943702ca0aae703ebaa86057f386a73242014c7755)
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/sandustry/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)
+- [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -47,7 +47,7 @@ VirusTotal: [Sandustry-Trainer-RU-v1.0.zip - 2/72](https://www.virustotal.com/gu
 
 ## Установка
 
-1. **Windows:** закройте игру, распакуйте `Sandustry-Trainer-RU-v1.0.zip` и запустите `Sandustry-Trainer-Setup.exe` -> **«Установить мод-меню»**.
+1. **Windows:** закройте игру, распакуйте `Sandustry-Trainer-RU-v1.0.zip` и запустите `Sandustry-Trainer.bat (0 .exe)` -> **«Установить мод-меню»**.
 2. **Steam Deck / Linux:** выполните в папке архива `sh install-steamdeck.sh`.
 3. **macOS:** запустите `install-macos.command` (или `sh install-steamdeck.sh` в Терминале).
 4. В игре открывайте «Пульт фабрики» клавишей `F1` или `L3 + R3` на геймпаде.
