@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/sandustry/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/sandustry/)
 
 # Sandustry - Mod Menu & Cheat Engine Table (.CT)
 
 Factory Console mod menu (17 options: free tech, 27 buildings, all gear, 3 presets), 5-entry .CT table, and starter save for Windows, Steam Deck, and macOS.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/sandustry/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/sandustry-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)
 
 Interface: RU (EN update planned)
 
@@ -15,16 +19,15 @@ Interface: RU (EN update planned)
 
 ## Install
 
-1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows extract and use `Sandustry-Trainer.bat` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+1. Download the latest archive from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
+2. On Windows extract and use `Sandustry-Trainer.bat`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [Sandustry-Trainer-RU-v1.0.zip - 2/72](https://www.virustotal.com/gui/file/f330b4ef646b368573dfdf1ed918e4e45ac1012ea805ea8b7ebcab4d4d9660b0) · [Sandustry-CheatMod-RU-v1.0.zip - 0/72](https://www.virustotal.com/gui/file/a6594c16c5b7b2838185a4943702ca0aae703ebaa86057f386a73242014c7755)
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/sandustry/)
+- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/sandustry/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,20 +37,23 @@ VirusTotal: [Sandustry-Trainer-RU-v1.0.zip - 2/72](https://www.virustotal.com/gu
 
 # Sandustry - «Пульт фабрики», таблица .CT и сохранение (v1.0)
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/sandustry/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)**
-
 «Пульт фабрики» на 17 функций (бесплатные технологии, все 27 построек, всё снаряжение с крюком-кошкой, 3 пресета), таблица Cheat Engine на 5 базовых строк и стартовое сохранение для **Sandustry** (`v0.6.0`, сборка `26751478`, Windows, Steam Deck / Linux и macOS).
 
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/sandustry/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/sandustry-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266) · [Telegram @neoru_droid](https://t.me/neoru_droid)
+
 ## Скачать
-- **[Внутриигровой «Пульт фабрики» на GitHub Releases](https://github.com/neoru-droid/sandustry-mod-ru/releases)** · **[Boosty](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)**
-- **[Таблица .CT и стартовое сохранение на GitHub Releases](https://github.com/neoru-droid/sandustry-mod-ru/releases)**
-- **[Страница игры в каталоге](https://neoru-droid.github.io/games/sandustry/)**
+
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/sandustry/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/sandustry-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Sandustry - Пульт фабрики](docs/screenshots/cover_wide.png)
 
 ## Установка
 
-1. **Windows:** закройте игру, распакуйте `Sandustry-Trainer-RU-v1.0.zip` и запустите `Sandustry-Trainer.bat (0 .exe)` -> **«Установить мод-меню»**.
+1. **Windows:** закройте игру, распакуйте `Sandustry-Trainer-RU-v1.0.zip` и запустите `Sandustry-Trainer.bat` -> **«Установить мод-меню»**.
 2. **Steam Deck / Linux:** выполните в папке архива `sh install-steamdeck.sh`.
 3. **macOS:** запустите `install-macos.command` (или `sh install-steamdeck.sh` в Терминале).
 4. В игре открывайте «Пульт фабрики» клавишей `F1` или `L3 + R3` на геймпаде.
