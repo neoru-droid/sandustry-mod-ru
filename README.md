@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/sandustry/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/sandustry/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)
 
 # Sandustry - Mod Menu & Cheat Engine Table (.CT)
 
@@ -30,7 +30,7 @@ VirusTotal: [Sandustry-Trainer-RU-v1.0.zip - 2/72](https://www.virustotal.com/gu
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Sandustry - «Пульт фабрики», таблица .CT и сохранение (v1.0)
 
@@ -39,7 +39,7 @@ VirusTotal: [Sandustry-Trainer-RU-v1.0.zip - 2/72](https://www.virustotal.com/gu
 «Пульт фабрики» на 17 функций (бесплатные технологии, все 27 построек, всё снаряжение с крюком-кошкой, 3 пресета), таблица Cheat Engine на 5 базовых строк и стартовое сохранение для **Sandustry** (`v0.6.0`, сборка `26751478`, Windows, Steam Deck / Linux и macOS).
 
 ## Скачать
-- **[Внутриигровой «Пульт фабрики» на Boosty](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)** (ранний доступ 7 дней: подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`, откроется всем **5 декабря 2026**)
+- **[Внутриигровой «Пульт фабрики» на GitHub Releases](https://github.com/neoru-droid/sandustry-mod-ru/releases)** · **[Boosty](https://boosty.to/cd_tixo/posts/d59084a0-5ec0-49e3-92fa-1aad29d53266)**
 - **[Таблица .CT и стартовое сохранение на GitHub Releases](https://github.com/neoru-droid/sandustry-mod-ru/releases)**
 - **[Страница игры в каталоге](https://neoru-droid.github.io/games/sandustry/)**
 
@@ -99,7 +99,7 @@ VirusTotal: [Sandustry-Trainer-RU-v1.0.zip - 2/72](https://www.virustotal.com/gu
 
 Заметили баг после патча игры - пишите в [Issues](https://github.com/neoru-droid/sandustry-mod-ru/issues).
 
-Предложить свою игру в очередь (`350 ₽`) или заказать разбор вне очереди (`750 ₽`) можно на [Boosty](https://boosty.to/cd_tixo) (подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`).
+Все сборки открыты. Поддержать разработку и предложить одиночную игру можно добровольно на [Boosty](https://boosty.to/cd_tixo).
 
 Все проекты автора: [каталог на сайте](https://neoru-droid.github.io/) · [каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram (@neoru_droid)](https://t.me/neoru_droid)
 
